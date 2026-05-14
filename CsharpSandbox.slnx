@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleApp/ConsoleApp.csproj" Id="2a43a14b-109d-4d29-bab7-7ccb120716a6" />
+  <Project Path="ExtensionMethod/ExtensionMethod.csproj" Id="654bb8bb-d606-412a-96be-8f93312d49e6" />
+</Solution>
